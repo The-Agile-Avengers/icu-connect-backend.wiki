@@ -5,3 +5,4 @@
 > * Rating
 > * StudyArea
 > * Instructor
+* [Project Structure](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki/Project-Structure)
