@@ -1,4 +1,4 @@
-The backend works with multiple entities
+The backend works with multiple entities and this page describes the individual entities and their connections. They represent the business logic layer.
 
 This page describes the following entities defined in the backend:
 * [User](#user)
