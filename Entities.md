@@ -1,3 +1,5 @@
+The backend works with multiple entities
+
 This page describes the following entities defined in the backend:
 * [User](#user)
 * [Community](#community)
@@ -7,6 +9,7 @@ This page describes the following entities defined in the backend:
 * [StudyArea](#studyarea)
 * [Instructor](#instructor)
 
+The following class diagram shows the entities, their fields and the connections between the entities: 
 ![ClassDiagram](https://github.com/The-Agile-Avengers/icu-connect-backend/assets/34037861/4e04bbfc-4358-45d1-bfe5-8a70d20a284c)
 
 ### User
