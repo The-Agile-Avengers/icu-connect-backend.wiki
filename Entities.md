@@ -1,4 +1,3 @@
-### Content
 This page describes the following entities defined in the backend:
 * [User](#user)
 * [Community](#community)
