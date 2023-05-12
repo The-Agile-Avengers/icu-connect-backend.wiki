@@ -1,0 +1,1 @@
+* [Entities](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki/Entities)
