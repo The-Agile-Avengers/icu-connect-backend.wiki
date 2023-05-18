@@ -8,15 +8,13 @@ The controllers are split up so that each controller works with one main entity.
 
 ### Service
 The folder service contains the functionality divided into interfaces and their implementations.
-
+Each service consists of an interface and at least one implementation and whenever it is used, it is referenced by the interface in order to provide flexibility.
 
 ### Model
-definition of datatypes and their DTOs
+This folder contains the definition of datatypes as the business and data layer. Furthermore, it contains the DTOs for the presentation layer.
+
 ### Repository
-repository definitions for all models
+In the repository folder the connection to the database for all models is made.
+
 ### Mapper
-Contains the definitions of the Mapstruct Mappers
-
-
-## Design Decisions
-* Each service consists of an interface and at least one implementation and whenever it is used, it is referenced by the interface in order to provide flexibility.
+In order to receive DTO objects from the business layer, this folder contains the definitions of the Mapstruct Mappers. 
