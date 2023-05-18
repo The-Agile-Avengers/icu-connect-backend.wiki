@@ -18,3 +18,6 @@ In the repository folder the connection to the database for all models is made.
 
 ### Mapper
 In order to receive DTO objects from the business layer, this folder contains the definitions of the Mapstruct Mappers. 
+
+### Config
+This folder contains general config files, such as security related content and exception handling files.
