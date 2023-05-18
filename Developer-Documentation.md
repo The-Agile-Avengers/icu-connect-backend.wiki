@@ -11,7 +11,7 @@ The folder service contains the functionality divided into interfaces and their 
 Each service consists of an interface and at least one implementation and whenever it is used, it is referenced by the interface in order to provide flexibility.
 
 ### Model
-This folder contains the definition of datatypes as the business and data layer. Furthermore, it contains the DTOs for the presentation layer.
+This folder contains the definition of datatypes as the business and data layer. Furthermore, it contains the DTOs for the presentation layer. The class diagram and further specifications can be found [here](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki/Entities).
 
 ### Repository
 In the repository folder the connection to the database for all models is made.
