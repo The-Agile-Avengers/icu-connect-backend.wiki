@@ -6,11 +6,12 @@ This page describes the following entities defined in the backend:
 * [Post](#post)
 * [Comment](#comment)
 * [Rating](#rating)
+* [File](#file)
 * [StudyArea](#studyarea)
 * [Instructor](#instructor)
 
 The following class diagram shows the entities, their fields and the connections between the entities: 
-![ClassDiagram](https://github.com/The-Agile-Avengers/icu-connect-backend/assets/34037861/4e04bbfc-4358-45d1-bfe5-8a70d20a284c)
+![DataModel](https://github.com/The-Agile-Avengers/icu-connect-backend/assets/34037861/1608011a-389f-4385-a9b8-111b70b725bd)
 
 ### User
 The user represents a student and is the object used for authorization and authentication.
@@ -63,6 +64,16 @@ A rating object is used to express a user's opinion on a course divided into thr
 | workload | Score for the required workload between 0-5 |
 | text | text explaining the given scores or containing additional comments |
 | thumbsUp | set of people who have liked the rating |
+
+### File
+The file object stores the information, such as location of an uploaded file.
+| Field | Description |
+| --- | ----------- |
+| creator | The user that uploaded the file |
+| creation | Time when the file was uploaded |
+| community | The community that the file is about |
+| filePath | Path to where the file is stored |
+| fileName | Name of the file |
 
 ### StudyArea
 The study area is an object that represents the different study fields and each user chooses one. In further developments, this could take on more functionality.
