@@ -1,2 +1,0 @@
-* [Entities](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki/Entities)
-* [Developer Documentation](https://github.com/The-Agile-Avengers/icu-connect-backend/wiki/Developer-Documentation)
